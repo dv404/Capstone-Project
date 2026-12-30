@@ -29,3 +29,5 @@ models/
 .idea/
 
 CAPSTONE_PROJECT.pdf
+
+.DS_Store
