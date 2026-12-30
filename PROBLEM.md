@@ -5,6 +5,8 @@
 
 ---
 
+Use the [learning path](./docs/LEARNING_PATH.md) for the order of work, verification steps, and CDAC labs beyond the capstone rubric.
+
 ## 1. The Problem
 
 Subscription businesses (telecom, SaaS, streaming) lose revenue to **customer churn**. Analysts want a self-service web platform where they can:
