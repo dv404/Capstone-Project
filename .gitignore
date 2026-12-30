@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.flake8
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local data & model artifacts
+data/
+models/
+/tmp/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
