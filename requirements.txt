@@ -1,0 +1,21 @@
+# FastAPI & server
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
+
+# Kafka
+aiokafka
+kafka-python-ng
+
+# ML / Data / PySpark
+pyspark
+pandas
+numpy
+
+# Testing & Linting
+pytest
+pytest-asyncio
+httpx
+flake8
