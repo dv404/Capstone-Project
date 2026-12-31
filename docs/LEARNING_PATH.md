@@ -2,11 +2,15 @@
 
 Build the app in small releases. In each PR, explain the concept in your own words, show a successful run and a failure case, and have your teammate reproduce the result. Swap who writes and reviews the next PR. Keep short lab notes with the commands, what you observed, and anything you would change.
 
-The instructor PDF defines the capstone. [PROBLEM.md](../PROBLEM.md) describes the two-person implementation. This guide adds practice for the CDAC *AI Compute Platforms, Applications & Trends* module. The session ranges below follow the five-page PGCP-AI August 2026 syllabus. The labs are proposed work.
+The instructor PDF defines the capstone. [PROBLEM.md](./PROBLEM.md) describes the two-person implementation. This guide adds practice for the CDAC *AI Compute Platforms, Applications & Trends* module. The session ranges below follow the five-page PGCP-AI August 2026 syllabus. The labs are proposed work.
+
+Use the [lab workbook](./LAB_WORKBOOK.md) for detailed exercises, verification, and an evidence checklist by syllabus session.
 
 ## 0. Set up the repository and first PR
 
 **Sessions 11–12 · Git and GitHub**
+
+Follow the [team workflow](./TEAM_WORKFLOW.md) for the first two PRs, including how to review locally, respond to feedback, and merge.
 
 - Both teammates clone the repository, check `git status`, and pull `main`. Add a synthetic sample dataset and agree on the CSV schema and Kafka message fields in the first shared PR. Include a clean CSV and small deliberate failure fixtures such as a missing column and an invalid target label.
 - Keep `main` as the permanent branch. Create a short-lived branch from current `main` for each task. For example, after checking that your working tree is clean:
@@ -42,7 +46,7 @@ The instructor PDF defines the capstone. [PROBLEM.md](../PROBLEM.md) describes t
 
 **Sessions 5–6 · Kafka and Spark integration**
 
-1. Send a training request to Kafka and return a job ID from FastAPI. Run the trainer separately. Send stage and terminal status events with the same job ID. Use the agreed event shapes in [PROBLEM.md](../PROBLEM.md).
+1. Send a training request to Kafka and return a job ID from FastAPI. Run the trainer separately. Send stage and terminal status events with the same job ID. Use the agreed event shapes in [PROBLEM.md](./PROBLEM.md).
 2. Implement job status lookup and live updates. Preserve the terminal result so a browser that reconnects after training can still display it. Use job IDs to handle redelivery without producing duplicate published models. Publish success only after the model and metadata are readable.
 3. Add the upload, monitor, and prediction screens. Test a successful run and a failed run in the UI. Add explicit model promotion. Record which model is active and practice switching back to a previous one.
 4. For the Spark streaming lab, consume `training-status` with Spark Structured Streaming and count outcomes over a time window. Checkpoint the query, restart it, and observe how it resumes. In a separate Kafka Connect lab, move synthetic status records through an available connector and explain how that differs from the app's producer and consumer.

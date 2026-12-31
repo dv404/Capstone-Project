@@ -5,7 +5,7 @@
 
 ---
 
-Use the [learning path](./docs/LEARNING_PATH.md) for the order of work, verification steps, and CDAC labs beyond the capstone rubric.
+Use the [learning path](./LEARNING_PATH.md) for the order of work, verification steps, and CDAC labs beyond the capstone rubric.
 
 ## 1. The Problem
 
@@ -142,7 +142,7 @@ Capstone-Project/
 ├── sample-data/          # Sample customers.csv + optional generator script
 ├── docker-compose.yml    # Kafka (KRaft), optional MinIO, spark-trainer, api, frontend
 ├── Jenkinsfile           # Multi-agent Declarative CI/CD pipeline
-├── PROBLEM.md            # This problem statement
+├── docs/PROBLEM.md       # This problem statement
 └── README.md             # Setup & usage instructions
 ```
 
