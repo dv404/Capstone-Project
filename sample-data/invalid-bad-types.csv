@@ -1,0 +1,4 @@
+customer_id,tenure_months,monthly_charges,total_charges,support_tickets,contract_type,payment_method,churned
+CUST-3001,abc,89.00,445.00,4,Month-to-month,Electronic check,1
+CUST-3002,36,xyz,1980.00,0,Two year,Credit card (automatic),0
+CUST-3003,12,70.00,840.00,2,One year,Mailed check,2
