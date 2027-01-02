@@ -23,3 +23,13 @@ Capstone-Project/
 ├── docs/              # Problem statement, learning path, and team workflow
 └── README.md
 ```
+
+## Work Logs
+
+- [Lakshit's Work — PySpark Setup & Parallel Cluster](docs/Lakshit_work.md)
+
+**Latest Output (`./spark-trainer/run-churn.sh`):**
+
+![Churn Counts Output](docs/images/lakshit_05_run_churn_output.jpg)
+
+**In a nutshell:** Set up PySpark locally and in a multi-node Docker Compose cluster (`spark-master` + 2 workers), validated `customers.csv` with an explicit schema, and ran a parallelized churn aggregation job via `spark-trainer/churn_counts.py` and `spark-trainer/run-churn.sh`.
